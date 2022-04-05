@@ -1,5 +1,13 @@
 # Instructions on local build
 
+## Assumptions 
+
+The end user will have the following installed in their local system.
+
+- JDK [8]
+- Maven [3.6.3]
+- Git [Latest]
+
 Follow the steps given below to perform a local build.
 
 1. Run the below command to clone the repo.
@@ -21,5 +29,5 @@ Follow the steps given below to perform a local build.
     `mvn compile`
     `mvn package`
 
-    At the end of the build, `target` folder will be created. This folder will contain `.jar` files that can be used to import fastjson into the project
+    At the end of the build, `target` folder will be created. This folder will contain `.jar` files that can be used to import fastjson into any project.
 
