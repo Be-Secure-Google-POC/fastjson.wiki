@@ -14,7 +14,7 @@ Follow the steps given below to perform a local build.
 
     `git clone https://github.com/Be-Secure-Google-POC/fastjson`
 
-    After cloning, the folder `fastjson` should be available in the present working directory.
+    After cloning, the folder `fastjson` should be available in the current working directory.
 
 2. Move into the repo using the below command.
 
