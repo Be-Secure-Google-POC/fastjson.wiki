@@ -1,5 +1,3 @@
-# Instructions on local build
-
 ## Assumptions 
 
 The end user will have the following installed in their local system.
@@ -7,6 +5,8 @@ The end user will have the following installed in their local system.
 - JDK [8]
 - Maven [3.6.3]
 - Git [Latest]
+
+## Steps
 
 Follow the steps given below to perform a local build.
 
