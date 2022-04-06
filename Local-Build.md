@@ -27,6 +27,7 @@ Follow the steps given below to perform a local build.
 4. Run the below command to perform the build.
 
     `mvn compile`
+
     `mvn package`
 
     At the end of the build, `target` folder will be created. This folder will contain `.jar` files that can be used to import fastjson into any project.
