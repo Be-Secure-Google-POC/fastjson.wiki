@@ -10,7 +10,7 @@
 * Create file with git diff details and place inside the target directory.
 * Zip the content inside the jar
 * Create release
-* Upload release
+* Publish release
 
 
 #### Each step explained in brief, 
