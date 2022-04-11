@@ -1,6 +1,6 @@
 ### Release.ymal execution steps explained
 
-#### In nutshell the main steps include, 
+#### The main steps include, 
 
 * Checkout the code
 * Scan the repo for SBOM
