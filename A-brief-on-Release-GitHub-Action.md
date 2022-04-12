@@ -1,4 +1,4 @@
-### Release.ymal execution steps explained
+### Release.yaml execution steps explained
 
 #### The main steps include, 
 
